@@ -1,0 +1,68 @@
+<div style="background-color: #FFFFFF; display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center; ">
+    <a href="#main-content" class="skip-link" style="width: 320px;">Skip to main content</a>
+    <nav aria-label="Main navigation" style="width: 320px;">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main id="main-content" style="display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+        align-items: flex-start;">
+        <h1>Contact</h1>
+        <section style="display: flex; justify-content: center;">
+            <form method="post" action="#" aria-label="Contact form" style="display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-content: center;
+    align-items: center;">
+                <fieldset
+                    style="display: flex; flex-direction: column; width: 320px; border-radius: 25px; background-color: fbfcff;">
+                    <legend>Your details</legend>
+                    <label for="name">Full name (required)</label>
+                    <input type="text" id="name" name="name" required style="border-radius:25px">
+                    <label for="email">Email (required)</label>
+                    <input type="email" id="email" name="email" required style="border-radius:25px">
+                    <label for="phone number" id="phone number">Phone Number (required)</label>
+                    <input type="tel" id="phone" name="phone number" style="border-radius:25px" required>
+                    <label for="message" id="message">Message for the Team</label>
+                    <input type="text" id="message" name="message" style="border-radius:25px">
+                </fieldset>
+                <fieldset
+                    style="display: flex; flex-direction: column; width: 320px; border-radius: 25px; background-color: fbfcff;">
+                    <legend>Your message</legend>
+                    <label for="subject">Subject (required)</label>
+                    <input type="text" id="subject" name="subject" required aria-describedby="subject-hint"
+                        style="border-radius:25px">
+                    <p id="subject-hint" class="form-hint">e.g. Lab 2, schedule, grading</p>
+                    <label for="msg">Message (required)</label>
+                    <textarea id="msg" name="message" rows="5" required style="border-radius: 25px;"></textarea>
+                </fieldset>
+                <fieldset
+                    style="display: flex; flex-direction: column; width: 320px; border-radius: 25px; background-color: fbfcff; display: flex; flex-direction: column;">
+                    <legend>How did you hear about us?</legend>
+                    <div class="div" style="display: flex; justify-content: space-between; "> <label
+                            for="hear-course">Course / university</label>
+                        <input type="radio" id="hear-course" name="hear" value="course">
+                    </div>
+                    <div class="div" style="display: flex; justify-content: space-between; "><label
+                            for="hear-search">Search / web</label>
+                        <input type="radio" id="hear-search" name="hear" value="search">
+                    </div>
+                    <div class="div" style="display: flex; justify-content: space-between; "><label
+                            for="hear-other">Other</label>
+                        <input type="radio" id="hear-other" name="hear" value="other">
+                    </div>
+                </fieldset>
+                <button type="submit" style="width: 320px; border-radius: 25px; height: 48px;outline: none ;">Send
+                    message</button>
+            </form>
+        </section>
+    </main>
+</div>
